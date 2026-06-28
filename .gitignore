@@ -1,0 +1,114 @@
+# ===========================================
+# Unity
+# ===========================================
+
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+MemoryCaptures/
+Recordings/
+
+# Asset Import Pipeline
+Assets/AssetStoreTools*
+
+# Auto-generated Visual Studio / Rider files
+.vs/
+.vscode/
+.idea/
+
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity generated files
+sysinfo.txt
+
+# ===========================================
+# Android
+# ===========================================
+
+.gradle/
+.gradle-cache/
+.gradle-build/
+
+# Android Studio
+*.apk
+*.aab
+*.ap_
+*.keystore
+*.jks
+
+# Local SDK settings
+local.properties
+
+# ===========================================
+# iOS
+# ===========================================
+
+DerivedData/
+
+# ===========================================
+# Crash Reports
+# ===========================================
+
+sysinfo.txt
+
+# ===========================================
+# OS Files
+# ===========================================
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ===========================================
+# Logs
+# ===========================================
+
+*.log
+
+# ===========================================
+# Temporary files
+# ===========================================
+
+*.tmp
+*.bak
+*.swp
+*.orig
+
+# ===========================================
+# Unity Addressables
+# (Uncomment only if using Addressables)
+# ===========================================
+
+# Assets/AddressableAssetsData/*/*.bin*
+
+# ===========================================
+# Do NOT ignore these folders
+# ===========================================
+#!Assets/
+#!Packages/
+#!ProjectSettings/
+# Unity temporary folder
+.utmp/
+
+# Firebase desktop plugins (not needed for Android)
+Assets/Firebase/Plugins/x86_64/
+
+# Ignore generated zip files
+Assets/*.zip
